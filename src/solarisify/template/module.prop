@@ -1,0 +1,6 @@
+id=doge_projectsolaris_solarisify
+name=SOLARIS-ify
+version=DEV (1)
+versionCode=1
+author=mrdoge0
+description=Most of the tweaks of project SOLARIS, but in a systemless module package for stock Nothing OS 3+ (preferably 5) users.
